@@ -2,6 +2,15 @@
 
 零外部依赖、单文件即开即用的 WebGL 3D 粉色晶莹凤尾蝶圣诞树网页礼物。支持手机竖屏、平板、微信与桌面浏览器，内置可视化定制面板，任何人都可以填入专属称呼、祝福、火花天数或相识日期、密信和背景音乐，生成分享链接或独立单文件送给重要的人。
 
+- **在线预览**：[weicode703.github.io/pink-butterfly-christmas-tree](https://weicode703.github.io/pink-butterfly-christmas-tree/)
+- **开源仓库**：[github.com/weicode703/pink-butterfly-christmas-tree](https://github.com/weicode703/pink-butterfly-christmas-tree)
+
+## 📸 效果预览
+
+| 法式丝绒火漆邀请函 | 晶莹凤尾蝶圣诞树 & 小兔彩蛋 |
+| :---: | :---: |
+| ![法式丝绒火漆邀请函](./assets/preview-invitation.jpg) | ![晶莹凤尾蝶圣诞树与小兔彩蛋](./assets/preview-tree.jpg) |
+
 ---
 
 ## ✨ 特色亮点
