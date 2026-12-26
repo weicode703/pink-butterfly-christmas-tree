@@ -1,0 +1,14 @@
+# Copyrighted / personal audio files — supply your own bgm.mp3 locally or at deploy time
+*.mp3
+*.m4a
+*.wav
+*.ogg
+
+# Local mirror copy (identical to index.html)
+粉色蝴蝶圣诞树.html
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
